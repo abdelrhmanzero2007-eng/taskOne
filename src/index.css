@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-darkBlue1: #0a0c1c;
+  --color-darkBlue2: #1b1937;
+  --color-darkBlue2-20: rgba(27,25,55,0.2); /* 20% opacity variant — hex: #1b193733 */
+  --color-text: #ffffff;
+  --color-textDark: #ab5cdb;
+  --font-Main: "Inter", sans-serif;
+}
